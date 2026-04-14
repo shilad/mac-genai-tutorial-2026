@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tone Matrix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Tone Matrix</h1>
+        <div id="grid"></div>
+        <div id="controls">
+            <button id="play-btn">Play</button>
+            <button id="clear-btn">Clear</button>
+            <label>
+                Tempo
+                <input type="range" id="tempo" min="60" max="240" value="120">
+            </label>
+        </div>
+        <p id="status">Audio not yet implemented &mdash; that&rsquo;s your job.</p>
+    </div>
+    <script src="tone-matrix.js"></script>
+</body>
+</html>
